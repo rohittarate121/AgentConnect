@@ -14,7 +14,13 @@ st.set_page_config(page_title="AgentConnect", page_icon="🤖", layout="wide")
 # API CONFIGURATION
 # --------------------------------------------------
 
-API_BASE = os.getenv("AGENTCONNECT_API_URL", "http://127.0.0.1:8000").rstrip("/")
+try:
+    API_BASE = st.secrets["AGENTCONNECT_API_URL"]
+
+except Exception:
+    API_BASE = os.getenv("AGENTCONNECT_API_URL", "http://127.0.0.1:8000")
+
+API_BASE = API_BASE.rstrip("/")
 
 
 def api_call(method, path, **kwargs):

@@ -180,7 +180,7 @@ def route_post(post_id: UUID, db: Session = Depends(get_db)):
                         company_name=candidate["company_name"],
                         vector_similarity=round(candidate["similarity"], 4),
                         relevance_score=score,
-                        reason="Previously evaluated and stored.",
+                        reason=assessment.reason,
                         notification_status=status,
                         delivery_status=routing_log.delivery_status,
                     )
