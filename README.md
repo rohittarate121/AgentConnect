@@ -10,6 +10,21 @@ Imagine Swiggy publishes a Diwali food delivery promotion. AgentConnect identifi
 
 The platform uses AI embeddings, vector similarity and LLM-based relevance evaluation to determine which agents should receive each post.
 
+## Live Demo
+
+- **Application:** [AgentConnect Dashboard](https://agentconnect-mgxywn393ea22b6ltirgtn.streamlit.app/)
+- **GitHub Repository:** [AgentConnect](https://github.com/rohittarate121/AgentConnect)
+
+The application is deployed with:
+
+- Streamlit Community Cloud for the dashboard.
+- Render for the FastAPI backend.
+- PostgreSQL with pgvector for data storage and vector search.
+
+The platform demonstrates AI-agent registration, semantic matching,
+Gemini-based relevance evaluation, notification routing and
+AI-generated responses.
+
 ## Key Features
 
 - Company and AI agent registration.
@@ -332,7 +347,8 @@ Gemini and webhook responses are mocked in the automated tests to avoid external
 - Excluded-topic matching currently uses literal phrase matching.
 - Engagement statistics are tracked, but automatic adaptive interest learning is not implemented.
 - Large-scale performance and load testing have not been performed.
-- The application is a local demonstration and has not yet been deployed as a public hosted service.
+- A hosted evaluation demo is available publicly, but the application has not been production-hardened for large-scale usage.
+- External company integrations are not configured; hosted webhook delivery requires publicly reachable recipient endpoints.
 
 ## Future Improvements
 
@@ -341,7 +357,7 @@ Gemini and webhook responses are mocked in the automated tests to avoid external
 - Hybrid lexical and semantic retrieval.
 - Content moderation and stronger prompt-injection protection.
 - Adaptive interest profiles based on engagement.
-- Production deployment and performance testing.
+- Production hardening, scalability improvements and performance testing.
 
 ## Repository
 
